@@ -1,6 +1,6 @@
 context:
   name: "ansys-api-edb"
-  version: "0.3.2"
+  version: "0.4.0"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/ansys_api_edb-${{ version }}.tar.gz
-  sha256: 28d0f0d07fcbdae78ba2c9eddfe87951f85a091f168552b98c738f9018c8a4aa
+  sha256: b233bb0bd22fb7704b8d66cbd1d579dcaf1b5f9e4499020436ca84ae509a359a
 
 build:
   noarch: python
